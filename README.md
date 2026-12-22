@@ -116,9 +116,7 @@ Education_Student_Performance_Dashboard/
 ├── student_dropout_risk_presentation.pptx
 ├── student_performance_dashboard.mp4
 ├── student_performance_dashboard.png
-├── README.md
-├── LICENSE
-└── .gitignore
+└── README.md
 ```
 
 ## 🖼️ Dashboard
