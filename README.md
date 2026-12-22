@@ -113,7 +113,7 @@ Education_Student_Performance_Dashboard/
 │
 ├── analysis.ipynb
 ├── data.csv
-├── Student_Dropout_Risk_Presentation.pptx
+├── student_dropout_risk_presentation.pptx
 ├── student_performance_dashboard.mp4
 ├── student_performance_dashboard.png
 ├── README.md
